@@ -1,3 +1,14 @@
-node_modules
+node_modules/
+dist/
+# Legacy runtime snapshots and backups may contain private data.
+/data/
+/backend/data/
+/backups/
+*.archive
+*.bson
+store.json
+store.json.tmp
 .env
-dist
+.env.*
+!.env.example
+*.log
