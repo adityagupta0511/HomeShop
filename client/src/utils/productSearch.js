@@ -1,0 +1,1 @@
+export const matchesProduct=(product,query)=>query.trim().toLowerCase().split(/\s+/).every(term=>[product.name,product.brand,product.category,product.subcategory].join(' ').toLowerCase().includes(term))
